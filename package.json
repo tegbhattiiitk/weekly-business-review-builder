@@ -1,0 +1,11 @@
+{
+  "name": "weekly-business-review-builder",
+  "version": "1.0.0",
+  "description": "Local tool: turns a six-week KPI table, targets, and owner notes into a one-page business review, exportable as Markdown.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "On-Time Delivery %",
+    "direction": "higher_is_better",
+    "target": 95,
+    "weeklyValues": [88, 89, 90, 91, 92, 93],
+    "note": "Carrier capacity has been constrained in Region West since week 2; a backup carrier is in onboarding.",
+    "decisionRequested": "Approve expedited onboarding of the backup carrier for Region West.",
+    "accountableOwner": "Logistics Lead",
+    "dueDate": "2026-02-15"
+  },
+  {
+    "name": "Customer Churn %",
+    "direction": "lower_is_better",
+    "target": 3,
+    "weeklyValues": [4.2, 4.0, 3.8, 3.9, 3.7, 3.5]
+  },
+  {
+    "name": "Net Promoter Score",
+    "direction": "higher_is_better",
+    "target": 50,
+    "weeklyValues": [52, 54, 53, 55, 57, 58]
+  },
+  {
+    "name": "Support Ticket Backlog",
+    "direction": "lower_is_better",
+    "target": 200,
+    "weeklyValues": [310, 300, 295, 280, 260, 250],
+    "note": "A backlog reduction plan launched in week 3; two new support hires start in week 7.",
+    "decisionRequested": "Confirm the week-7 hire start dates are still on track.",
+    "accountableOwner": "Support Operations Lead",
+    "dueDate": "2026-02-10"
+  },
+  {
+    "name": "Gross Margin %",
+    "direction": "higher_is_better",
+    "target": 40,
+    "weeklyValues": [41, 40, 39, 38, 37, 36],
+    "note": "Promotional discounting increased in week 4 in response to a competitor price cut.",
+    "decisionRequested": "Decide whether to continue promotional pricing into next quarter.",
+    "accountableOwner": "Finance Lead",
+    "dueDate": "2026-02-05"
+  }
+]
